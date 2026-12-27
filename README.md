@@ -141,6 +141,7 @@ Vendor-published free tiers on LLM inference endpoints you can plug into **Aider
 | **ModelScope (魔搭社区)** | **200 魔粒/day** (+50 after linking an Alibaba Cloud account). | API-Inference: DeepSeek-V4.1-Flash-1017, MiniMax-M3.1-Flash. | Real-name + Alibaba Cloud link + email verification. | [modelscope.cn](https://modelscope.cn/) |
 | **Telnyx** | **$25 AI credit** for new users (falls back to $5 after upgrade). | DeepSeek V4.1 Flash, GLM-5.3, GLM-5.3 Flash, Kimi K3 via Telnyx Inference. | No card needed. | [telnyx.com](https://telnyx.com/) |
 | **OpenRouter** | Free `baidu/ernie-5.5-flash-preview:free` (shared 50/day, 20/min across free models). | ERNIE 5.5 Flash Preview and rotating free models. | Aggregates vendor endpoints; free-tier rate limits. | [openrouter.ai](https://openrouter.ai/) |
+| **DropRouter** | **$1 credit** for eligible new accounts, on any model; 7 days or until the first top-up. | Claude, GPT, Gemini, DeepSeek and others; OpenAI- and Anthropic-compatible. | No card needed; one trial per browser and network. Prepaid reseller, $10 minimum top-up. | [droprouter.com/docs](https://droprouter.com/docs) |
 | **Shanghai AI Lab Intern (书生·端砚)** | Monthly free 墨点 (ink-credit) Token Plan during the test period. | DeepSeek-V4.1-Flash-1017, GLM-5.3, Qwen3.8-27B. | API key required; quota shown in account. | See official site |
 | **DeepSeek Harness** | **¥6 open-platform credit** on desktop login (limited stock). | deepseek-flash and deepseek-v4-pro. | Desktop client; +86 phone number. | [deepseek.com](https://www.deepseek.com/) |
 

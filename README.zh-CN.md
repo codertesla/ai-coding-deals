@@ -141,6 +141,7 @@ AI 编程工具的订阅档位、积分倍率与免费配额几乎每月都在�
 | **魔搭社区 ModelScope** | 每天 **200 魔粒**（绑阿里云账号再 +50）。 | API-Inference：DeepSeek-V4.1-Flash-1017、MiniMax-M3.1-Flash。 | 实名 + 绑阿里云 + 验证邮箱。 | [modelscope.cn](https://modelscope.cn/) |
 | **Telnyx** | 新用户 **$25 AI 额度**（升级后降为 $5）。 | DeepSeek V4.1 Flash、GLM-5.3、GLM-5.3 Flash、Kimi K3（Telnyx Inference）。 | 无需绑卡。 | [telnyx.com](https://telnyx.com/) |
 | **OpenRouter** | 免费 `baidu/ernie-5.5-flash-preview:free`（共享每日 50 次 / 每分钟 20 次）。 | ERNIE 5.5 Flash Preview 及轮换免费模型。 | 官方聚合接入；受免费档速率限制。 | [openrouter.ai](https://openrouter.ai/) |
+| **DropRouter** | 符合条件的新账户 **$1 额度**，可用于任意模型；7 天内或首次充值前有效。 | Claude、GPT、Gemini、DeepSeek 等；兼容 OpenAI 与 Anthropic 接口。 | 无需绑卡；每个浏览器和网络限一次。预付费转售平台，最低充值 $10。 | [droprouter.com/docs](https://droprouter.com/docs) |
 | **书生·端砚** *（上海 AI Lab）* | 测试期每月赠墨点 Token Plan。 | DeepSeek-V4.1-Flash-1017、GLM-5.3、Qwen3.8-27B。 | 需创建 API Key；额度见账户。 | 见官网 |
 | **DeepSeek Harness** | 桌面版登录送 **6 元开放平台赠金**（限量）。 | deepseek-flash 与 deepseek-v4-pro。 | 桌面客户端；+86 手机号。 | [deepseek.com](https://www.deepseek.com/) |
 
